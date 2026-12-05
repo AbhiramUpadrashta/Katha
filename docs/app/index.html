@@ -474,7 +474,7 @@ const LIBUI = { en: { lib: "Library", orig: "Katha originals", all: "All", more:
   hi: { lib: "पुस्तकालय", orig: "कथा की अपनी पुस्तकें", all: "सभी", more: "और दिखाएँ", books: "पुस्तकें", loading: "पुस्तक खुल रही है…", cont: "पढ़ना जारी रखें", none: "कोई पुस्तक नहीं मिली।", offline: "पुस्तक नहीं खुल सकी। इंटरनेट जाँचें।" },
   te: { lib: "గ్రంథాలయం", orig: "కథ ప్రత్యేక పుస్తకాలు", all: "అన్నీ", more: "మరిన్ని చూపించు", books: "పుస్తకాలు", loading: "పుస్తకం తెరుస్తోంది…", cont: "చదవడం కొనసాగించండి", none: "ఏ పుస్తకమూ దొరకలేదు.", offline: "పుస్తకం తెరవలేకపోయాం. ఇంటర్నెట్ చూడండి." } };
 const L = k => LIBUI[lang][k];
-const LIB_BASE = PLATFORM === "android" ? "https://bubbles.foo.ng/Katha/books/" : "../books/";
+const LIB_BASE = PLATFORM === "android" ? "https://zestaro.foo.ng/Katha/books/" : "../books/";
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 function loadCatalog() {
   if (CATALOG) return Promise.resolve(CATALOG);
