@@ -1,4 +1,4 @@
-// Katha — comic panel renderer. Turns a scene string into an SVG: vintage paper tones,
+// Lemontales — comic panel renderer. Turns a scene string into an SVG: vintage paper tones,
 // ink silhouettes with a neon rim, halftone dots. All shapes are original.
 (function () {
   const BG = {

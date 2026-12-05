@@ -1,4 +1,4 @@
-// Katha — book shelf. Full retellings of the great epics, written for Katha by Bubbles
+// Lemontales — book shelf. Full retellings of the great epics, written for Lemontales by Mr Zestaro & Co
 // from the public-domain Sanskrit and Telugu traditions. Each chapter: { t: title, x: text } in en / hi / te.
 window.BOOKS = [
 { id: "ramayana-book", cover: "dusk|sun@80,22,10|palace@50,62,40|hero@40,76,15,bow|woman@58,77,14",

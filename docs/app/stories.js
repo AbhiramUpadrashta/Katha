@@ -1,4 +1,4 @@
-// Katha — stories. Public-domain epics, folk tales and myths, retold as original comics by Bubbles Aro.
+// Lemontales — stories. Public-domain epics, folk tales and myths, retold as original comics by Mr Zestaro & Co.
 // Each panel: [scene, english, hindi, telugu]. Scene = "background|item@x,y,size[,f]|..." drawn by art.js.
 window.CATS = {
   epic:   { en: "Indian Epics", hi: "भारतीय महाकाव्य", te: "భారతీయ ఇతిహాసాలు" },

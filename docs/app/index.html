@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Katha — comics and books to read</title>
-<meta name="description" content="Katha by Bubbles: illustrated comics of the Ramayana, Mahabharata, Tenali Rama, Akbar–Birbal, Panchatantra, Greek and Egyptian myths in English, Hindi and Telugu — read them or listen.">
+<title>Lemontales — comics and books to read</title>
+<meta name="description" content="Lemontales by Mr Zestaro & Co: illustrated comics of the Ramayana, Mahabharata, Tenali Rama, Akbar–Birbal, Panchatantra, Greek and Egyptian myths in English, Hindi and Telugu — read them or listen.">
 <meta name="theme-color" content="#0c0716">
 <link rel="icon" href="../icon.svg">
 <link rel="manifest" href="manifest.json">
@@ -257,7 +257,7 @@ body.libmode .chip.on{background:#f3e7d3;color:#2a1d12;box-shadow:none;border-co
 </head>
 <body>
 <header>
-  <div><div class="logo">KATHA</div><div class="by">by Bubbles</div></div>
+  <div><div class="logo">KATHA</div><div class="by">by Mr Zestaro & Co</div></div>
   <span class="sp"></span>
   <div class="langs" id="langs"><button data-l="en">EN</button><button data-l="hi" class="lang-hi">हिं</button><button data-l="te" class="lang-te">తె</button></div>
   <button class="ib" id="sBtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
@@ -318,9 +318,9 @@ const $ = s => document.querySelector(s);
 const store = { get(k, d) { try { const v = localStorage.getItem("katha." + k); return v === null ? d : JSON.parse(v) } catch { return d } },
                 set(k, v) { try { localStorage.setItem("katha." + k, JSON.stringify(v)) } catch {} } };
 const UI = {
-  en: { all: "All", favs: "Favourites", cont: "Continue reading", read: "Read", listen: "Listen", panels: "panels", search: "Search stories in any language…", none: "No stories match your search.", feat: "Featured", end: "The End", again: "Read again", more: "More stories", settings: "Settings", version: "Version", check: "Check for updates", latest: "You have the latest version.", newv: "A new version is ready", update: "Update", voice: "Narration voice", novoice: "No voice for this language on this device. Install it in your device's text-to-speech settings, or use the Katha Android app.", hero: "Epics, legends and folk tales — drawn as comics, plus hundreds of free classic books to read — in English, Hindi and Telugu.", lib: "Library", about: "Made by Bubbles. Stories from public-domain epics, folk tales and myths, retold and drawn as original comics." },
-  hi: { all: "सभी", favs: "पसंदीदा", cont: "पढ़ना जारी रखें", read: "पढ़ें", listen: "सुनें", panels: "चित्र", search: "किसी भी भाषा में कहानी खोजें…", none: "कोई कहानी नहीं मिली।", feat: "ख़ास", end: "समाप्त", again: "फिर से पढ़ें", more: "और कहानियाँ", settings: "सेटिंग्स", version: "संस्करण", check: "अपडेट जाँचें", latest: "आपके पास नवीनतम संस्करण है।", newv: "नया संस्करण तैयार है", update: "अपडेट करें", voice: "आवाज़", novoice: "इस डिवाइस पर इस भाषा की आवाज़ नहीं है। डिवाइस की टेक्स्ट-टू-स्पीच सेटिंग्स में इसे जोड़ें, या Katha Android ऐप इस्तेमाल करें।", hero: "महाकाव्य, किंवदंतियाँ और लोककथाएँ — कॉमिक्स के रूप में, और सैकड़ों मुफ़्त क्लासिक पुस्तकें — हिंदी, अंग्रेज़ी और तेलुगु में।", lib: "संग्रह", about: "Bubbles द्वारा बनाया गया। सार्वजनिक महाकाव्यों, लोककथाओं और मिथकों की कहानियाँ, नए चित्रों के साथ।" },
-  te: { all: "అన్నీ", favs: "ఇష్టమైనవి", cont: "చదవడం కొనసాగించండి", read: "చదవండి", listen: "వినండి", panels: "చిత్రాలు", search: "ఏ భాషలోనైనా కథలు వెతకండి…", none: "ఏ కథా దొరకలేదు.", feat: "ప్రత్యేకం", end: "సమాప్తం", again: "మళ్లీ చదవండి", more: "మరిన్ని కథలు", settings: "సెట్టింగ్‌లు", version: "వెర్షన్", check: "అప్‌డేట్‌ల కోసం చూడండి", latest: "మీ దగ్గర తాజా వెర్షన్ ఉంది.", newv: "కొత్త వెర్షన్ సిద్ధంగా ఉంది", update: "అప్‌డేట్ చేయండి", voice: "వాయిస్", novoice: "ఈ పరికరంలో ఈ భాషకు వాయిస్ లేదు. టెక్స్ట్-టు-స్పీచ్ సెట్టింగ్‌లలో జోడించండి, లేదా Katha Android యాప్ వాడండి.", hero: "ఇతిహాసాలు, పురాణాలు, జానపద కథలు — కామిక్స్‌గా, ఇంకా వందలాది ఉచిత క్లాసిక్ పుస్తకాలు — తెలుగు, హిందీ, ఇంగ్లీష్‌లో.", lib: "గ్రంథాలయం", about: "Bubbles రూపొందించింది. ఇతిహాసాలు, జానపద కథలు, పురాణాలను కొత్త బొమ్మలతో తిరిగి చెప్పిన కామిక్స్." },
+  en: { all: "All", favs: "Favourites", cont: "Continue reading", read: "Read", listen: "Listen", panels: "panels", search: "Search stories in any language…", none: "No stories match your search.", feat: "Featured", end: "The End", again: "Read again", more: "More stories", settings: "Settings", version: "Version", check: "Check for updates", latest: "You have the latest version.", newv: "A new version is ready", update: "Update", voice: "Narration voice", novoice: "No voice for this language on this device. Install it in your device's text-to-speech settings, or use the Lemontales Android app.", hero: "Epics, legends and folk tales — drawn as comics, plus hundreds of free classic books to read — in English, Hindi and Telugu.", lib: "Library", about: "Made by Mr Zestaro & Co. Stories from public-domain epics, folk tales and myths, retold and drawn as original comics." },
+  hi: { all: "सभी", favs: "पसंदीदा", cont: "पढ़ना जारी रखें", read: "पढ़ें", listen: "सुनें", panels: "चित्र", search: "किसी भी भाषा में कहानी खोजें…", none: "कोई कहानी नहीं मिली।", feat: "ख़ास", end: "समाप्त", again: "फिर से पढ़ें", more: "और कहानियाँ", settings: "सेटिंग्स", version: "संस्करण", check: "अपडेट जाँचें", latest: "आपके पास नवीनतम संस्करण है।", newv: "नया संस्करण तैयार है", update: "अपडेट करें", voice: "आवाज़", novoice: "इस डिवाइस पर इस भाषा की आवाज़ नहीं है। डिवाइस की टेक्स्ट-टू-स्पीच सेटिंग्स में इसे जोड़ें, या Lemontales Android ऐप इस्तेमाल करें।", hero: "महाकाव्य, किंवदंतियाँ और लोककथाएँ — कॉमिक्स के रूप में, और सैकड़ों मुफ़्त क्लासिक पुस्तकें — हिंदी, अंग्रेज़ी और तेलुगु में।", lib: "संग्रह", about: "Mr Zestaro & Co द्वारा बनाया गया। सार्वजनिक महाकाव्यों, लोककथाओं और मिथकों की कहानियाँ, नए चित्रों के साथ।" },
+  te: { all: "అన్నీ", favs: "ఇష్టమైనవి", cont: "చదవడం కొనసాగించండి", read: "చదవండి", listen: "వినండి", panels: "చిత్రాలు", search: "ఏ భాషలోనైనా కథలు వెతకండి…", none: "ఏ కథా దొరకలేదు.", feat: "ప్రత్యేకం", end: "సమాప్తం", again: "మళ్లీ చదవండి", more: "మరిన్ని కథలు", settings: "సెట్టింగ్‌లు", version: "వెర్షన్", check: "అప్‌డేట్‌ల కోసం చూడండి", latest: "మీ దగ్గర తాజా వెర్షన్ ఉంది.", newv: "కొత్త వెర్షన్ సిద్ధంగా ఉంది", update: "అప్‌డేట్ చేయండి", voice: "వాయిస్", novoice: "ఈ పరికరంలో ఈ భాషకు వాయిస్ లేదు. టెక్స్ట్-టు-స్పీచ్ సెట్టింగ్‌లలో జోడించండి, లేదా Lemontales Android యాప్ వాడండి.", hero: "ఇతిహాసాలు, పురాణాలు, జానపద కథలు — కామిక్స్‌గా, ఇంకా వందలాది ఉచిత క్లాసిక్ పుస్తకాలు — తెలుగు, హిందీ, ఇంగ్లీష్‌లో.", lib: "గ్రంథాలయం", about: "Mr Zestaro & Co రూపొందించింది. ఇతిహాసాలు, జానపద కథలు, పురాణాలను కొత్త బొమ్మలతో తిరిగి చెప్పిన కామిక్స్." },
 };
 const LI = { en: 1, hi: 2, te: 3 };
 let lang = store.get("lang", (navigator.language || "en").startsWith("te") ? "te" : (navigator.language || "").startsWith("hi") ? "hi" : "en");
@@ -457,8 +457,8 @@ async function checkUpdates(manual) {
 }
 $("#setBtn").onclick = () => {
   $("#sheetBox").innerHTML = `<h3>${T("settings")}</h3>
-  <div class="it"><span>${T("version")}<small>Katha ${APP_VERSION} · ${PLATFORM === "android" ? "Android" : "Web"}</small></span><button class="btn pri" id="chk">${T("check")}</button></div>
-  ${PLATFORM === "web" ? `<div class="it"><span>Android<small>Get the Katha app</small></span><a class="btn" href="https://github.com/${REPO}/releases/latest/download/Katha.apk">APK</a></div>` : ""}
+  <div class="it"><span>${T("version")}<small>Lemontales ${APP_VERSION} · ${PLATFORM === "android" ? "Android" : "Web"}</small></span><button class="btn pri" id="chk">${T("check")}</button></div>
+  ${PLATFORM === "web" ? `<div class="it"><span>Android<small>Get the Lemontales app</small></span><a class="btn" href="https://github.com/${REPO}/releases/latest/download/Katha.apk">APK</a></div>` : ""}
   <div class="it" style="border:0"><span><small>${T("about")}</small></span></div>`;
   $("#sheet").classList.add("open");
   $("#chk").onclick = () => checkUpdates(true);
@@ -470,7 +470,7 @@ let bk = null, sec = 0, page = 0, pages = 1, er = store.get("er", { fs: 19, them
 let CATALOG = null, libLang = store.get("libLang", "all"), libGenre = "all", libShown = 120;
 const FONTS = { serif: { en: '"Noto Serif",Georgia,serif', hi: '"Noto Serif Devanagari","Noto Serif",serif', te: '"Noto Serif Telugu","Noto Serif",serif' },
                 sans: { en: '"Space Grotesk",system-ui,sans-serif', hi: '"Noto Sans Devanagari",sans-serif', te: '"Noto Sans Telugu",sans-serif' } };
-const LIBUI = { en: { lib: "Library", orig: "Katha originals", all: "All", more: "Show more", books: "books", loading: "Opening book…", cont: "Continue reading", none: "No books match.", offline: "Couldn't open this book. Check your connection." },
+const LIBUI = { en: { lib: "Library", orig: "Lemontales originals", all: "All", more: "Show more", books: "books", loading: "Opening book…", cont: "Continue reading", none: "No books match.", offline: "Couldn't open this book. Check your connection." },
   hi: { lib: "पुस्तकालय", orig: "कथा की अपनी पुस्तकें", all: "सभी", more: "और दिखाएँ", books: "पुस्तकें", loading: "पुस्तक खुल रही है…", cont: "पढ़ना जारी रखें", none: "कोई पुस्तक नहीं मिली।", offline: "पुस्तक नहीं खुल सकी। इंटरनेट जाँचें।" },
   te: { lib: "గ్రంథాలయం", orig: "కథ ప్రత్యేక పుస్తకాలు", all: "అన్నీ", more: "మరిన్ని చూపించు", books: "పుస్తకాలు", loading: "పుస్తకం తెరుస్తోంది…", cont: "చదవడం కొనసాగించండి", none: "ఏ పుస్తకమూ దొరకలేదు.", offline: "పుస్తకం తెరవలేకపోయాం. ఇంటర్నెట్ చూడండి." } };
 const L = k => LIBUI[lang][k];

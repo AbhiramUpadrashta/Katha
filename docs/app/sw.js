@@ -1,4 +1,4 @@
-// Network first, so new versions arrive right away; the cache keeps Katha working offline.
+// Network first, so new versions arrive right away; the cache keeps Lemontales working offline.
 const C = "katha";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
