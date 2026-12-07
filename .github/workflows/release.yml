@@ -1,4 +1,4 @@
-name: Build & Release Katha (Android)
+name: Build & Release Lemontales (Android)
 on:
   push:
     branches: [main]
@@ -37,13 +37,13 @@ jobs:
           rm -f android/app/src/main/assets/www/app/sw.js
           rm -rf android/app/src/main/assets/www/books   # the library is read online from zestaro.foo.ng
           gradle -p android assembleRelease --no-daemon 2>&1 | tee g.log || { grep -E "^e: |error:|What went wrong|Could not|Execution failed|Cause" -A2 g.log | head -40 | while IFS= read -r l; do echo "::error::$l"; done; exit 1; }
-          cp android/app/build/outputs/apk/release/app-release.apk Katha.apk
+          cp android/app/build/outputs/apk/release/app-release.apk Katha.apk && cp Katha.apk Lemontales.apk
       - name: Publish release
         if: steps.v.outputs.go == 'true'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           V=${{ steps.v.outputs.version }}
-          gh release create "v$V" Katha.apk --title "Katha $V" --latest --notes "Katha $V — comics you can read and hear, by Bubbles.
+          gh release create "v$V" Katha.apk Lemontales.apk --title "Lemontales $V" --latest --notes "Lemontales $V — comics and books you can read and hear, by Mr Zestaro & Co.
 
-          **Android:** download Katha.apk on your phone, open it and tap Install. The app tells you when a new version is ready.
+          **Android:** download Lemontales.apk on your phone, open it and tap Install. The app tells you when a new version is ready.
           **Web & iPhone:** https://zestaro.foo.ng/Katha/app/"
